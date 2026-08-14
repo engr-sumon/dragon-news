@@ -1,10 +1,24 @@
+import { Outlet } from "react-router";
+import Header from "../Components/Header";
 
 
 const HomeLayout = () => {
     return (
         <div >
 
-            <h1 className='text-center text-2xl'>Welcome to Dragon news Home Page</h1>
+           <Header></Header>
+
+           <section className="latest"> latest</section>
+
+           <main>
+
+            <section className="left-nav">left</section>
+
+            <Outlet></Outlet>
+
+            <section className="right-nav">left</section>
+            
+           </main>
             
         </div>
     );
