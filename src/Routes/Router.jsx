@@ -1,11 +1,27 @@
 import { createBrowserRouter } from "react-router";
 import HomeLayout from "../Layouts/HomeLayout";
+import Home from "../Pages/Home";
+import CategoryNews from "../Components/CategoryNews";
+
 
 
 const router =createBrowserRouter([
     {
         path:"/",
-        element: <HomeLayout></HomeLayout>
+        element: <HomeLayout></HomeLayout>,
+        children:[
+            {
+                path:"/",
+                Component:Home
+            },
+            {
+                path:"/category/:id",
+                Component:CategoryNews,
+                loader:()=>fetch("/news.json")
+            }
+            
+        
+        ]
     },
     {
         path:"auth",
@@ -15,6 +31,7 @@ const router =createBrowserRouter([
         path:"/*",
         element: <h1>Error Layout 404</h1>
     },
+    
 ])
 
 export default router;

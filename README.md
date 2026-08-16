@@ -62,26 +62,21 @@ npm run dev
 
 The project is ready for further development.
 
-
-
-
 @theme{
-  
-  --color-primary: #403F3F;
-  --color-secondary: #D72050;
-  --color-dark-7: #F3F3F3;
-  --color-dark-6: #E7E7E7;
-  --color-dark-4: #9F9F9F;
-  --color-dark-3: #706F6F;
-  --color-dark-2: #403F3F;
+
+--color-primary: #403F3F;
+--color-secondary: #D72050;
+--color-dark-7: #F3F3F3;
+--color-dark-6: #E7E7E7;
+--color-dark-4: #9F9F9F;
+--color-dark-3: #706F6F;
+--color-dark-2: #403F3F;
 
 }
 
+npm i date-fns for curent date
+npm i react-fast-marquee
 
-
-
-
-npm i date-fns for curent date 
-
+react inpm install react-icons
 
 #

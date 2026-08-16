@@ -1,5 +1,9 @@
 import { Outlet } from "react-router";
 import Header from "../Components/Header";
+import LatestNews from "../Components/LatestNews";
+import Navbar from "../Components/Navbar";
+import LeftAside from "../Components/LeftAside";
+import RightAside from "../Components/RightAside";
 
 
 const HomeLayout = () => {
@@ -8,16 +12,15 @@ const HomeLayout = () => {
 
            <Header></Header>
 
-           <section className="latest"> latest</section>
+           <section> <LatestNews></LatestNews> </section>
+           <nav><Navbar></Navbar></nav>
 
-           <main>
+           <main className="w-11/12 mx-auto *:border grid grid-cols-12 gap-6">
+     
+            <aside className="col-span-3"><LeftAside></LeftAside></aside>
+            <section  className="col-span-6"><Outlet></Outlet></section>
+            <aside className="col-span-3" ><RightAside></RightAside></aside>
 
-            <section className="left-nav">left</section>
-
-            <Outlet></Outlet>
-
-            <section className="right-nav">left</section>
-            
            </main>
             
         </div>
