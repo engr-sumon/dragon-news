@@ -4,6 +4,7 @@ import {
   FaRegBookmark,
   FaShareAlt,
 } from "react-icons/fa";
+import { Link } from "react-router";
 
 const NewsCard = ({ news }) => {
   const {
@@ -14,6 +15,7 @@ const NewsCard = ({ news }) => {
     rating,
     total_view,
     author,
+    id
   } = news;
 
   // Author published date
@@ -84,7 +86,7 @@ const NewsCard = ({ news }) => {
 
 
         {/* News Image */}
-        <div className="w-full h-[250px] overflow-hidden rounded-md">
+        <div className="w-full h-[250] overflow-hidden rounded-md">
           <img
             src={thumbnail_url}
             alt={title}
@@ -110,9 +112,10 @@ const NewsCard = ({ news }) => {
 
 
           {/* Read More */}
-          <button className="text-orange-500 font-semibold text-lg mt-1 hover:underline">
+          <Link to={`/newsdetails/${id}`} className="text-orange-500 font-semibold text-lg mt-1 hover:underline">
             Read More
-          </button>
+          </Link>
+          
 
         </div>
 

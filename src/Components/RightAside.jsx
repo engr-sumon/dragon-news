@@ -1,4 +1,4 @@
-import { FaFacebook, FaInstagram, FaTwitter } from "react-icons/fa";
+import { FaFacebook, FaTwitter } from "react-icons/fa";
 import instagram from "../assets/instagram.png";
 import swimming from "../assets/swimming.png";
 import classImg from "../assets/class.png";
